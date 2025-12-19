@@ -1,0 +1,608 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    color: whitesmoke;
+    font-family: 'Outfit';
+  /* --angle: 45deg; 
+background: linear-gradient(var(--angle), oklab(19.1% 0.007 -0.078), oklab(31.6% 0.011 -0.116), oklab(46.3% 0.019 -0.126), oklab(60.9% 0.022 -0.109), oklab(75.4% 0.017 -0.068))*/
+/*--angle: 45deg; 
+background: linear-gradient(var(--angle), oklab(30.8% -0.001 0.009), oklab(53.2% 0.193 -0.08), oklab(72% 0.127 0.082))*/
+/*--angle: 45deg; 
+background: linear-gradient(var(--angle), oklab(53% 0.171 -0.205), oklab(22.1% -0.02 -0.063))*/
+/*background: #16222A;  
+background: -webkit-linear-gradient(to right, #3A6073, #16222A);  
+background: linear-gradient(to right, #3A6073, #16222A);  */
+background: #000000;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #434343, #000000);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #434343, #000000); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+html{
+    scroll-behavior: smooth;
+}
+
+nav {
+
+    font-size: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul {
+    margin-top: 40px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+
+}
+
+nav ul li {
+    display: inline;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    margin-left: 60px;
+   
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    
+}
+
+nav ul li:hover {
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+}
+
+.port {
+    margin-top: 60px;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.port h1 {
+    font-weight: bold;
+    font-size: 50px;
+    letter-spacing: 2px;
+}
+
+.header {
+    height: 700px;
+    margin-top: 40px;
+    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+
+}
+
+.head {
+    font-weight: bold;
+    font-size: 30px;
+    margin-left: 150px;
+}
+
+.head h1 {
+    margin-top: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+span{
+background: #9CECFB;   
+background: -webkit-linear-gradient(to right , #9CECFB , #65C7F7, #0052D4);  
+background: linear-gradient(to right, #9CECFB , #65C7F7, #0052D4); 
+background-clip: text;
+color: transparent;
+
+}
+
+
+.head h2 {
+    margin-bottom: 50px;
+}
+
+.mypic {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.about {
+    margin-left: 200px;
+    margin-top: 50px;
+    height: 500px;
+    display: flex;
+    margin-right: 200px;
+}
+
+.aboutme {
+    margin-top: 50px;
+    margin-bottom: 80px;
+}
+
+.aboutme h1 {
+    text-align: center;
+    margin-bottom: 80px;
+    font-size: 80px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.aboutme p {
+    font-size: large;
+    line-height: 30px;
+    letter-spacing: 1.2px;
+    text-align: justify;
+
+}
+
+.Skills {
+    margin-top: 200px;
+    height: 600px;
+    width: 1500px;
+    margin-left: 200px;   
+}
+
+.Skills h1{
+    font-size: 80px;
+    justify-content: center;
+    font-weight: bold;
+    margin-bottom: 50px;
+   
+}
+
+.Skills div{
+    display: inline-block;
+    border: 3px solid white;
+    height: 120px;
+    width:300px;
+    margin-left: 40px;
+    margin-top: 30px;
+    border-radius: 20px;
+  
+   
+}
+.Skills i{
+   
+    align-items: center;
+    font-size: 50px; 
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.Skills h4{
+   margin-left: 100px;
+   font-size: large;
+
+}
+#java{
+    margin-left: 125px;
+}
+ #j{
+    margin-left: 120px;
+}
+#js{
+margin-left: 125px;
+}
+#html{
+    margin-left: 130px;
+}
+#h{
+    margin-left: 124px;
+}
+#css{
+    margin-left: 128px;
+}
+#c{
+    margin-left: 128px;
+}
+#sql{
+    margin-left: 130px;
+}
+#sq{
+    margin-left: 123px;
+}
+#spring{
+    margin-left: 115px;
+}
+#s{
+    margin-left: 90px;
+}
+#react{
+    margin-left: 120px;
+}
+#r{
+    margin-left: 110px;
+}
+#git{
+    margin-left: 124px;
+}
+#g{
+    margin-left: 115px;
+}
+
+.projects{
+  height: 700px;
+  margin-top: 80px;
+  margin-left: 100px;
+  margin-right: 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: .6rem;
+
+}
+.title{
+    margin-top: 150px;
+    text-align: center;
+}
+.title h1{
+    font-size: 80px;
+    letter-spacing: 1.2px;
+    margin-bottom: 40px;
+}
+
+.project h3{
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    padding: 5px;
+
+}
+
+.project{
+    margin-top: 80px;
+    height: 500px;
+    width: 300px;
+    border: 1px solid white;
+    display: inline-block;
+    border-radius: 10px;
+    text-align: center;
+      background-color: whitesmoke;
+    color: black;
+    box-shadow: 0 1rem 3rem rgba(161, 159, 159, 0.7);
+
+}
+#one{
+    margin-left: 200px;
+}
+#two{
+    margin-left: 150px;
+}
+#three{
+    margin-left: 100px;
+}
+
+.project p{
+    margin-top: 10px;
+    text-align: center;
+    font-size: large;
+    letter-spacing: .0px;
+}
+
+button{
+    
+   
+    margin-top: 50px;
+    background-color: black;
+    font-weight: bold;
+    height: 60px;
+    width: 150px;
+    border-radius: 20px;
+    color: whitesmoke;
+}
+button a{
+    text-decoration: none;
+    color:whitesmoke;
+    font-size: large;
+    font-weight: bold;
+    font-family: 'Outfit';
+    letter-spacing: .8px;
+}
+#three button{
+    margin-top: 88px;
+}
+
+footer{
+    height: 200px;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 100px;
+background: #304352;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #d7d2cc, #304352);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #d7d2cc, #304352); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+.social{
+    margin-left: 720px;
+}
+.social div{
+    display: inline-block;
+    
+    margin-left: 60px;
+}
+.social i{
+    font-size: 60px;
+}
+.social p{
+    margin-top: 5px;
+    font-size: large;
+}
+#insta:hover{
+    color:  #d62976
+}
+#email:hover{
+color: #f0633c;
+}
+#link:hover{
+    color: rgb(66, 186, 255);
+}
+a{
+    color: white;
+
+}
+
+
+/* Responsive Design */
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+    .header {
+        grid-template-columns: 1fr;
+        height: auto;
+        gap: 1rem;
+    }
+
+    .head {
+        margin-left: 50px;
+        text-align: center;
+    }
+
+    .mypic {
+        justify-content: center;
+    }
+
+    .about {
+        margin-left: 50px;
+        margin-right: 50px;
+    }
+
+    .Skills {
+        width: auto;
+        margin-left: 50px;
+        margin-right: 50px;
+    }
+
+    .Skills div {
+        width: 250px;
+        margin-left: 20px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr 1fr;
+        margin-left: 50px;
+        margin-right: 50px;
+    }
+
+    .social {
+        margin-left: 400px;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    nav ul li {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .port h1 {
+        font-size: 30px;
+    }
+
+    .header {
+        grid-template-columns: 1fr;
+        height: auto;
+        gap: 1rem;
+        margin-top: 20px;
+    }
+
+    .head {
+        margin-left: 20px;
+        text-align: center;
+    }
+
+    .head h1 {
+        font-size: 20px;
+        margin-top: 10px;
+    }
+
+    .mypic img {
+        width: 80%;
+        max-width: 300px;
+    }
+
+    .about {
+        margin-left: 20px;
+        margin-right: 20px;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .aboutme h1 {
+        font-size: 40px;
+        margin-bottom: 40px;
+    }
+
+    .aboutme p {
+        font-size: medium;
+        line-height: 25px;
+    }
+
+    .Skills {
+        width: auto;
+        margin-left: 20px;
+        margin-right: 20px;
+        height: auto;
+    }
+
+    .Skills h1 {
+        font-size: 50px;
+    }
+
+    .Skills div {
+        width: calc(50% - 20px);
+        margin-left: 10px;
+        margin-top: 20px;
+        height: 100px;
+    }
+
+    .Skills i {
+        font-size: 40px;
+        margin-top: 5px;
+    }
+
+    .Skills h4 {
+        font-size: medium;
+        margin-left: 50px;
+    }
+
+    /* Adjust margins for skill names */
+    #java { margin-left: 60px; }
+    #j { margin-left: 55px; }
+    #js { margin-left: 60px; }
+    #html { margin-left: 65px; }
+    #h { margin-left: 59px; }
+    #css { margin-left: 63px; }
+    #c { margin-left: 63px; }
+    #sql { margin-left: 65px; }
+    #sq { margin-left: 58px; }
+    #spring { margin-left: 50px; }
+    #s { margin-left: 40px; }
+    #react { margin-left: 55px; }
+    #r { margin-left: 50px; }
+    #git { margin-left: 59px; }
+    #g { margin-left: 50px; }
+
+    .projects {
+        grid-template-columns: 1fr;
+        margin-left: 20px;
+        margin-right: 20px;
+        height: auto;
+        gap: 1rem;
+    }
+
+    .title h1 {
+        font-size: 50px;
+    }
+
+    .project {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 40px;
+        height: auto;
+    }
+
+    #one, #two, #three {
+        margin-left: 0;
+    }
+
+    .project h3 {
+        font-size: 25px;
+        margin-bottom: 30px;
+    }
+
+    .project p {
+        font-size: medium;
+    }
+
+    button {
+        height: 50px;
+        width: 130px;
+        font-size: medium;
+    }
+
+    #three button {
+        margin-top: 50px;
+    }
+
+    footer {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    .social {
+        margin-left: 0;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .social div {
+        margin-left: 20px;
+    }
+
+    .social i {
+        font-size: 40px;
+    }
+
+    .social p {
+        font-size: medium;
+    }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+    .port h1 {
+        font-size: 25px;
+    }
+
+    .head h1 {
+        font-size: 18px;
+    }
+
+    .aboutme h1 {
+        font-size: 30px;
+    }
+
+    .Skills h1 {
+        font-size: 40px;
+    }
+
+    .Skills div {
+        width: calc(100% - 20px);
+        margin-left: 10px;
+    }
+
+    .title h1 {
+        font-size: 40px;
+    }
+
+    .project h3 {
+        font-size: 20px;
+    }
+
+    button {
+        height: 45px;
+        width: 120px;
+        font-size: small;
+    }
+}
